@@ -1,6 +1,6 @@
 # Prerequisite
 
-1. Hadoop and its environment variable is defined.
+1. Hadoop and its environment variable are defined.
 
 # How to Run the program
 
